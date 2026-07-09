@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Bingo",
+        "breed": "Teddy Bear"
+    },
+    {
+        "id": 2,
+        "name": "Kaylee",
+        "breed": "Chorkie"
+    },
+    {
+        "id": 3,
+        "name": "Miley",
+        "breed": "Pomachon"
+    }
+]
